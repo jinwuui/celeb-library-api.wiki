@@ -1,9 +1,7 @@
-## HOME
----
+# HOME
 
-### Project
+## Project
 
-### Convention
+## Convention
 
-### Archive
-***
+## Archive
